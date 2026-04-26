@@ -1,0 +1,235 @@
+{
+  "items": [
+    {
+      "id": "9c7937c7d8de446fb678ac62282a8c58",
+      "type": "top",
+      "name": "Grey textured short-sleeve shirt",
+      "aesthetic": [
+        "Casual",
+        "Relaxed"
+      ],
+      "tags": [
+        "Textured fabric",
+        "Short sleeve",
+        "Button-up",
+        "Collared"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/08fee901494941df967c9cdd689d0990.png"
+    },
+    {
+      "id": "94065c16306149b3ba18da71ceab36dc",
+      "type": "top",
+      "name": "Red and beige striped button-up shirt",
+      "aesthetic": [
+        "casual",
+        "retro"
+      ],
+      "tags": [
+        "short sleeve",
+        "collared",
+        "striped",
+        "button-up"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/5ede09ac2c5c4d5cb09b4e8ded3e5ad1.png"
+    },
+    {
+      "id": "eae85c45a30e4630b95ae67c1f2aa018",
+      "type": "top",
+      "name": "Light blue hooded sweatshirt",
+      "aesthetic": [
+        "casual",
+        "comfy"
+      ],
+      "tags": [
+        "hoodie",
+        "sweatshirt",
+        "casual"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/aeace6746cf24bdf88f43b2a61334245.png"
+    },
+    {
+      "id": "c08250cba47540b1a983513963beebb6",
+      "type": "bottom",
+      "name": "Grey wide leg jeans",
+      "aesthetic": [
+        "Streetwear",
+        "Comfort"
+      ],
+      "tags": [
+        "Loose fit",
+        "Denim",
+        "Casual"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/f2b95323f76647fbaf174d77883d1a09.png"
+    },
+    {
+      "id": "1ece702eac84475d8dc5e47fec9f68a1",
+      "type": "shoes",
+      "name": "White and brown Adidas sneakers",
+      "aesthetic": [
+        "sporty",
+        "casual"
+      ],
+      "tags": [
+        "low-top",
+        "lace-up",
+        "sporty",
+        "brand logo"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/9a58f2681cc648d7baa1beb4703bdbcd.png"
+    },
+    {
+      "id": "1f5490c3b2554ebe9c56228f18fceaa1",
+      "type": "bottom",
+      "name": "Washed black wide-leg jeans",
+      "aesthetic": [
+        "streetwear",
+        "urban"
+      ],
+      "tags": [
+        "unisex",
+        "casual",
+        "denim"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/74ca36f4ccdd4ab1ac94022e1a1932a5.png"
+    },
+    {
+      "id": "e8e7bc1dd271474c989bcdf372ef75eb",
+      "type": "outerwear",
+      "name": "Navy oversized hooded zip-up",
+      "aesthetic": [
+        "oversized",
+        "streetwear"
+      ],
+      "tags": [
+        "navy",
+        "hoodie",
+        "zipper",
+        "oversized",
+        "casual"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/b55cda26a5944692a120270bf0412676.png"
+    },
+    {
+      "id": "e4a214c3ee904f21b3bd07523e57614f",
+      "type": "bottom",
+      "name": "Washed wide-leg denim jeans",
+      "aesthetic": [
+        "streetwear",
+        "relaxed"
+      ],
+      "tags": [
+        "blue",
+        "denim",
+        "wide-leg",
+        "baggy"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/4254656d18b94420885a0f43db391abf.png"
+    },
+    {
+      "id": "864fd05587b84c4d8ed8a6b24262cd63",
+      "type": "shoes",
+      "name": "Tan suede lace-up shoes",
+      "aesthetic": [
+        "casual"
+      ],
+      "tags": [
+        "tan",
+        "suede",
+        "lace-up",
+        "brown"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/70d63f84d2eb4757b21591365ba27036.png"
+    },
+    {
+      "id": "4ea0b7987afd4b4c992d251934a8df91",
+      "type": "accessory",
+      "name": "Light beige backpack straps",
+      "aesthetic": [
+        "casual",
+        "utility"
+      ],
+      "tags": [
+        "beige",
+        "backpack",
+        "strap",
+        "utility"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/d7b8eb712a674b469deb2cfa853d947a.png"
+    },
+    {
+      "id": "9d767a93b1414e77910d2fb60208061b",
+      "type": "top",
+      "name": "Black short-sleeve graphic t-shirt",
+      "aesthetic": [
+        "streetwear",
+        "urban"
+      ],
+      "tags": [
+        "oversized",
+        "graphic",
+        "casual"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/650c985ffd4b48c1ba77783654f01259.png"
+    },
+    {
+      "id": "c824125bd7a4430295e7caca7760f046",
+      "type": "top",
+      "name": "White long-sleeve undershirt",
+      "aesthetic": [
+        "streetwear",
+        "casual"
+      ],
+      "tags": [
+        "layered",
+        "basic",
+        "cotton"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/e88a34ffbd794671b0a44f623961e219.png"
+    },
+    {
+      "id": "f1b2d79391044c0c85d69e37e2967f52",
+      "type": "bottom",
+      "name": "Olive green wide-leg cargo pants",
+      "aesthetic": [
+        "streetwear",
+        "military"
+      ],
+      "tags": [
+        "baggy",
+        "utility",
+        "distressed"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/1ddf24b1339f485bb741ae9440937cc1.png"
+    },
+    {
+      "id": "415acd31511a410f932cb7b375e92c4a",
+      "type": "shoes",
+      "name": "Silver and beige chunky sneakers",
+      "aesthetic": [
+        "streetwear",
+        "sporty"
+      ],
+      "tags": [
+        "athletic",
+        "retro",
+        "layered"
+      ],
+      "image": "",
+      "image_url": "/assets/uploads/cefa731ca4eb476e83cb22d3e24390d3.png"
+    }
+  ]
+}

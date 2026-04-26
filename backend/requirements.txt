@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+httpx
+python-dotenv
+fastmcp
+sentence-transformers
+Pillow
+rembg
+onnxruntime
